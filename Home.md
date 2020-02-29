@@ -1,5 +1,18 @@
 # ideal-goggles 🥽✨
 
+## Comparison 2020-02-29
+
+| library | date       | commit                                   |
+| ------- | ---------- | ---------------------------------------- |
+| glibc   | 2020-02-28 | b5b7fb76e15c0db545aa11a3ce88f836e5d01a19 |
+| icu     | 2020-02-27 | 63e480dedcbff7208f21a6e2f516d6fbe215bc83 |
+
+- [locale overview](2020-02-29-locale-overview)
+- [equal in formatting](2020-02-29-equal)
+- [equal without whitespace](2020-02-29-whitespace)
+- [formatted using the same chars](2020-02-29-same-chars)
+- [formatted using different chars](2020-02-29-different)
+
 ## Comparison 2019-09-08
 
 | library | date       | commit                                   |
